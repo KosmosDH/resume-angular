@@ -1,8 +1,14 @@
 # Angular Resume
 
+[Русская версия ↓](#на-русском)
+
 An Angular application with a resume-oriented page.
 
-## Existing report
+## На русском
+
+Учебное приложение на Angular со страницей резюме. Ниже сохранён исходный отчёт.
+
+### Existing report / Исходный отчёт
 
 # Report
 
